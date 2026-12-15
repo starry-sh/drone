@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+received/
+*.csv
+*.part
+*.bin
+*.uf2
